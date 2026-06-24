@@ -1,0 +1,28 @@
+body{
+    background-color: #f77f00;
+}
+.head{
+    color:darkblue;
+}
+#bglime{
+    background-color: lime;
+}
+.h{
+    color:red;
+}
+p{
+    color:white;
+}
+#para{
+    color:darkgreen;
+}
+span.p{
+    color:black;
+    font-size:35px;
+}
+a[href="https://www.tutedude.com/"]{
+    background-color:yellow;
+}
+a[href="https://www.google.com/"]{
+    background-color: lightblue;
+}
